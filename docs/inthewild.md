@@ -75,8 +75,7 @@ From all around our beautiful shared world. 🏡 🏫 🏛️
 - [Universidad Nacional Autónoma de México](https://archivodigital.iibi.unam.mx/es)
     - *access restricted to on-campus only*
 
-- [University of Edinburgh Libraries](https://www.ed.ac.uk/information-services/library-museum-gallery)
-    - _*Development of Archipelago environment began late 2023. Beta instance live November 2025. Public link to be shared soon._
+- [University of Edinburgh Libraries](https://digital.collections.ed.ac.uk/)
 
 ## We should be here 
 
